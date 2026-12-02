@@ -467,6 +467,108 @@
       text-align: center;
       margin-top: 4px;
     }
+
+    /* 寫作法寶與主要學習內容 */
+    .learning-layout {
+      display: grid;
+      grid-template-columns: 320px minmax(0, 950px);
+      align-items: start;
+      gap: 26px;
+      width: 100%;
+      max-width: 1340px;
+      margin: 25px auto;
+      padding: 0 18px;
+    }
+    .learning-layout > .container {
+      min-width: 0;
+      max-width: none;
+      margin: 0;
+      padding: 0;
+    }
+    .writing-tools {
+      background: #fff;
+      border: 3px solid #ce93d8;
+      border-radius: 20px;
+      padding: 22px 18px;
+      box-shadow: 0 6px 15px rgba(74, 20, 140, 0.06);
+    }
+    .writing-tools h2 { font-size: 1.65rem; margin-bottom: 8px; }
+    .writing-tools h3 { font-size: 1.25rem; margin: 18px 0 8px; }
+    .writing-tools p { line-height: 1.8; font-size: 1rem; }
+    .writing-tools .tools-intro { color: #654571; }
+    .writing-tools .tools-topic {
+      background: #f3e5f5;
+      padding: 10px 12px;
+      border-radius: 10px;
+      margin: 12px 0;
+    }
+    .writing-level { margin-top: 16px; }
+    .writing-level h4 { font-size: 1rem; color: #7b1fa2; margin-bottom: 8px; }
+    .writing-method {
+      border: 1px solid #e1bee7;
+      border-radius: 12px;
+      margin-top: 8px;
+      overflow: hidden;
+    }
+    .writing-method summary {
+      cursor: pointer;
+      background: #faf5fc;
+      padding: 13px 12px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      line-height: 1.5;
+    }
+    .writing-method summary:hover { background: #f3e5f5; }
+    .writing-method summary:focus-visible {
+      outline: 3px solid #7b1fa2;
+      outline-offset: -3px;
+    }
+    .writing-method-body { padding: 12px; }
+    .writing-example {
+      margin: 12px 0;
+      padding: 12px;
+      border-left: 4px solid #ab47bc;
+      background: #faf5fc;
+      border-radius: 0 8px 8px 0;
+    }
+    .writing-tools .writing-tip { color: #654571; font-size: 0.95rem; }
+    .writing-tools .tools-note {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid #e1bee7;
+      font-size: 0.95rem;
+      color: #654571;
+    }
+    @media (max-width: 1000px) {
+      .learning-layout { grid-template-columns: 280px minmax(0, 1fr); gap: 18px; }
+      .grade-cards-grid { grid-template-columns: 1fr; gap: 16px; }
+    }
+    @media (max-width: 760px) {
+      .learning-layout { grid-template-columns: minmax(0, 1fr); padding: 0 12px; margin: 18px auto; }
+      .header-title { font-size: 1.8rem; }
+      .header-sub { font-size: 1rem; }
+      .calendar-card { flex-direction: column; align-items: stretch; padding: 16px; }
+      .date-box { margin: 0 0 16px; }
+      .gateway-title { font-size: 1.5rem; }
+      .writing-tools { padding: 18px 16px; }
+    }
+
+    .tools-menu > summary,
+    .tools-chapter > summary {
+      cursor: pointer;
+      line-height: 1.5;
+      font-weight: bold;
+      border-radius: 8px;
+      padding: 6px;
+    }
+    .tools-menu > summary { font-size: 1.65rem; }
+    .tools-chapter > summary { font-size: 1.25rem; background: #f3e5f5; padding: 12px; }
+    .tools-menu > summary:hover,
+    .tools-chapter > summary:hover { background: #f3e5f5; }
+    .tools-menu > summary:focus-visible,
+    .tools-chapter > summary:focus-visible { outline: 3px solid #7b1fa2; outline-offset: 2px; }
+    .tools-menu-body { padding-top: 14px; }
+    .tools-chapter-body { padding-top: 4px; }
   </style>
 </head>
 <body>
@@ -487,7 +589,73 @@
   </div>
   <div class="app-notice" id="app-notice" role="alert"></div>
 
-  <div class="container">
+  <div class="learning-layout">
+    <aside class="writing-tools" aria-labelledby="writing-tools-title">
+      <details class="tools-menu">
+        <summary id="writing-tools-title">✨ 寫作法寶</summary>
+        <div class="tools-menu-body">
+          <details class="tools-chapter">
+            <summary>文章開頭</summary>
+            <div class="tools-chapter-body">
+      <p class="tools-topic">共同例題〈樂於助人的奶奶〉</p>
+      <p class="tools-intro">點選方法名稱，查看說明、例子及學習提示。</p>
+      <section class="writing-level" aria-labelledby="writing-level-0">
+        <h4 id="writing-level-0">第一級</h4>
+        <details class="writing-method">
+          <summary>開門見山</summary>
+          <div class="writing-method-body">
+            <p>一開始便介紹主要人物，直接點出文章的主題。</p>
+            <div class="writing-example"><p><strong>例子</strong></p><p>我的奶奶是一位樂於助人的人。鄰居遇到困難時，她總會主動伸出援手。替陳婆婆買菜、教鄰家的孩子做功課，都是她生活中再平常不過的事。</p></div>
+            <p class="writing-tip"><strong>學習提示</strong><br>先交代「寫誰」，再點出人物的主要特點，讓讀者知道文章要寫甚麼。</p>
+          </div>
+        </details>
+      </section>
+      <section class="writing-level" aria-labelledby="writing-level-1">
+        <h4 id="writing-level-1">第二級</h4>
+        <details class="writing-method">
+          <summary>和讀者對話</summary>
+          <div class="writing-method-body">
+            <p>以提問或親切的話語開場，邀請讀者思考，再引出文章的主角。</p>
+            <div class="writing-example"><p><strong>例子</strong></p><p>你身邊有沒有這樣的人？誰忘了帶雨傘，她便把自己的傘借出去；誰生病了，她便煮好熱粥送上門。我的奶奶就是這樣的人，總把別人的需要放在心上。</p></div>
+            <p class="writing-tip"><strong>學習提示</strong><br>問題要與主題有關，提問後便要引出人物，避免接連發問，遲遲沒有進入正題。</p>
+          </div>
+        </details>
+        <details class="writing-method">
+          <summary>回憶聯想</summary>
+          <div class="writing-method-body">
+            <p>由眼前的物件、聲音或景象，聯想到過去的經歷，引出要記敘的人和事。</p>
+            <div class="writing-example"><p><strong>例子</strong></p><p>每當看見門邊那把褪了色的雨傘，我便想起去年放學時的一場大雨。那天，奶奶把傘借給一位抱着孩子的鄰居，自己卻淋濕了半邊身子。她樂於助人的身影，至今仍留在我的腦海裏。</p></div>
+            <p class="writing-tip"><strong>學習提示</strong><br>先寫眼前看見或聽見的事物，再交代它勾起了甚麼回憶。兩者之間要有自然的聯繫。</p>
+          </div>
+        </details>
+      </section>
+      <section class="writing-level" aria-labelledby="writing-level-3">
+        <h4 id="writing-level-3">第三級</h4>
+        <details class="writing-method">
+          <summary>設置懸念</summary>
+          <div class="writing-method-body">
+            <p>先寫一個令人好奇的情況，暫時不交代全部原因，讓讀者想繼續追看。</p>
+            <div class="writing-example"><p><strong>例子</strong></p><p>晚飯時間到了，奶奶的座位卻空着。桌上的湯漸漸涼了，我望向門口，心裏納悶：她明明已經煮好晚飯，怎麼又提着保溫壺匆匆出門了？</p></div>
+            <p class="writing-tip"><strong>學習提示</strong><br>正文必須解開疑問。例如，接着交代奶奶得知獨居的陳婆婆生病，便趕去送粥。懸念要與她樂於助人的特點相連。</p>
+          </div>
+        </details>
+        <details class="writing-method">
+          <summary>引用名人名言、詩句等</summary>
+          <div class="writing-method-body">
+            <p>引用與主題相關的名言、詩句或諺語，再連結到文章的人物或事情。</p>
+            <div class="writing-example"><p><strong>例子</strong></p><p>「老吾老，以及人之老。」《孟子》中的這句話，讓我想起自己的奶奶。她除了照顧家人，也常常關心鄰里的長者。誰行動不便，她便幫忙買菜；誰獨自在家，她便抽空探望。</p></div>
+            <p class="writing-tip"><strong>學習提示</strong><br>這句話的意思是，尊敬自己的長輩，並把這份心意推及別人的長輩。引用前要核對原文及出處，引用後也要說明它與主角的關係。</p>
+          </div>
+        </details>
+      </section>
+      <p class="tools-note">級別代表練習的進階次序。寫作時，要按文章內容選擇合適的開頭。</p>
+            </div>
+          </details>
+        </div>
+      </details>
+    </aside>
+    <main class="container">
+
     
     <!-- 1. 年級選擇首頁 -->
     <div id="grade-gateway">
@@ -552,6 +720,7 @@
       <div id="posts-container"></div>
     </div>
 
+    </main>
   </div>
 
   <!-- 彈窗：教師登入 -->
